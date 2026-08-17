@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom'
+import SEO from '../components/SEO.jsx'
 import highway from '../assets/highway.jpeg'
 import stadium from '../assets/stadium.jpeg'
 import industrial from '../assets/industrial.jpeg'
@@ -27,6 +28,13 @@ const PROJECTS = [
 export default function Project() {
   return (
     <main>
+      <SEO
+        title="Electrical & Highmast Projects Showcase"
+        description="Explore completed electrical and lighting infrastructure projects by Zen Multi Services, including Highway Lighting, Stadium High Mast Poles, and Industrial Installations in Bihar & Jharkhand."
+        keywords="Highway Lighting Bihar, Stadium High Mast Lighting, Industrial Electrical Installations Muzaffarpur, Zen Multi Services Projects"
+        canonicalPath="/project"
+      />
+
       <section className="hero">
         <div className="hero-overlay" />
         <div className="hero-content">
@@ -34,7 +42,7 @@ export default function Project() {
           <h1 className="hero-title">Delivering Reliable Installations</h1>
           <p className="hero-text">Selected project types where we've delivered lighting and electrical infrastructure.</p>
           <div className="hero-actions">
-            <a className="btn btn-primary" href="/contact">Request Project Quote</a>
+            <Link className="btn btn-primary" to="/contact">Request Project Quote</Link>
             <a className="btn btn-outline" href="#projects">View Gallery</a>
           </div>
         </div>

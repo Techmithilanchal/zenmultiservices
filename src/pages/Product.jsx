@@ -1,4 +1,6 @@
 import { useEffect, useState } from 'react'
+import { Link } from 'react-router-dom'
+import SEO from '../components/SEO.jsx'
 import led from '../assets/led.png'
 import wires from '../assets/wires.png'
 import switches from '../assets/switches.png'
@@ -27,7 +29,6 @@ export default function Product() {
       const raw = localStorage.getItem('zen_enquiry') || '[]'
       let list = JSON.parse(raw)
       if (!Array.isArray(list)) list = []
-      // avoid duplicates
       if (!list.includes(name)) list.push(name)
       localStorage.setItem('zen_enquiry', JSON.stringify(list))
       setAddedItems(list)
@@ -39,6 +40,13 @@ export default function Product() {
 
   return (
     <main>
+      <SEO
+        title="Electrical & Lighting Products Catalog"
+        description="Browse professional-grade electrical equipment including High Mast Lighting Systems, Octagonal Poles, Solar Street Lights, LED Fixtures, Wires & Cables by Zen Multi Services."
+        keywords="High Mast Systems, Octagonal Poles, Solar Street Lights, Electrical Wires, Industrial Lighting Supplier Bihar"
+        canonicalPath="/product"
+      />
+
       <section className="hero">
         <div className="hero-overlay" />
         <div className="hero-content">
@@ -47,7 +55,7 @@ export default function Product() {
           <p className="hero-text">Explore our curated selection of professional-grade products for highways, streets and industrial projects.</p>
           <div className="hero-actions">
             <a className="btn btn-primary" href="#products">Browse Products</a>
-            <a className="btn btn-outline" href="/contact">Request Quote</a>
+            <Link className="btn btn-outline" to="/contact">Request Quote</Link>
           </div>
         </div>
       </section>
@@ -79,7 +87,7 @@ export default function Product() {
                 >
                   {addedItems.includes('LED Lights') ? 'Added' : 'Enquire'}
                 </button>
-                <a className="btn btn-outline" href="/product/led">View</a>
+                <Link className="btn btn-outline" to="/product/led">View Details</Link>
               </div>
             </div>
           </article>
@@ -96,7 +104,7 @@ export default function Product() {
                 >
                   {addedItems.includes('Wires & Cables') ? 'Added' : 'Enquire'}
                 </button>
-                <a className="btn btn-outline" href="/product/wires">View</a>
+                <Link className="btn btn-outline" to="/product/wires">View Details</Link>
               </div>
             </div>
           </article>
@@ -113,7 +121,7 @@ export default function Product() {
                 >
                   {addedItems.includes('Switches') ? 'Added' : 'Enquire'}
                 </button>
-                <a className="btn btn-outline" href="/product/switches">View</a>
+                <Link className="btn btn-outline" to="/product/switches">View Details</Link>
               </div>
             </div>
           </article>
@@ -130,7 +138,7 @@ export default function Product() {
                 >
                   {addedItems.includes('High Mast Systems') ? 'Added' : 'Enquire'}
                 </button>
-                <a className="btn btn-outline" href="/product/highmast">View</a>
+                <Link className="btn btn-outline" to="/product/highmast">View Details</Link>
               </div>
             </div>
           </article>
@@ -147,7 +155,7 @@ export default function Product() {
                 >
                   {addedItems.includes('Octagonal Poles') ? 'Added' : 'Enquire'}
                 </button>
-                <a className="btn btn-outline" href="/product/poles">View</a>
+                <Link className="btn btn-outline" to="/product/poles">View Details</Link>
               </div>
             </div>
           </article>
@@ -164,7 +172,7 @@ export default function Product() {
                 >
                   {addedItems.includes('Solar Street Lights') ? 'Added' : 'Enquire'}
                 </button>
-                <a className="btn btn-outline" href="/product/solar">View</a>
+                <Link className="btn btn-outline" to="/product/solar">View Details</Link>
               </div>
             </div>
           </article>
@@ -181,7 +189,7 @@ export default function Product() {
                 >
                   {addedItems.includes('Decorative Poles') ? 'Added' : 'Enquire'}
                 </button>
-                <a className="btn btn-outline" href="/product/decorative">View</a>
+                <Link className="btn btn-outline" to="/product/decorative">View Details</Link>
               </div>
             </div>
           </article>
@@ -198,13 +206,13 @@ export default function Product() {
                 >
                   {addedItems.includes('Street Lighting') ? 'Added' : 'Enquire'}
                 </button>
-                <a className="btn btn-outline" href="/product/street">View</a>
+                <Link className="btn btn-outline" to="/product/street">View Details</Link>
               </div>
             </div>
           </article>
         </div>
         {/* floating enquiry shortcut */}
-        <a className="enquiry-button" href="/contact">Enquiry ({addedItems.length})</a>
+        <Link className="enquiry-button" to="/contact">Enquiry ({addedItems.length})</Link>
       </section>
     </main>
   )

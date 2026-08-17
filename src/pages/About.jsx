@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import SEO from '../components/SEO.jsx'
 import philipsLogo from '../assets/philips-logo.jpeg'
 import ushaLogo from '../assets/usha-logo.jpg'
 import cromptonLogo from '../assets/crompton-logo.png'
@@ -41,6 +42,13 @@ export default function About() {
 
   return (
     <main>
+      <SEO
+        title="About Us - Leading Electrical & Highmast Supplier"
+        description="Learn about Zen Multi Services, our mission, experienced team, and authorized brand partnerships with Philips, Usha, Crompton, Orient, Panasonic, KEI, and Transrail in Bihar & Jharkhand."
+        keywords="About Zen Multi Services, Electrical Contractor Muzaffarpur, Philips Partner Bihar, High Mast Pole Supplier"
+        canonicalPath="/about"
+      />
+
       <section className="section">
         <div className="section-header">
           <h2>About Zen Multi Services</h2>

@@ -362,6 +362,22 @@ body {
   flex-wrap: wrap;
 }
 
+.hero-actions .btn-outline {
+  color: #ffffff;
+  border: 2px solid var(--accent);
+  background: rgba(255, 183, 1, 0.15);
+  backdrop-filter: blur(4px);
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+}
+
+.hero-actions .btn-outline:hover {
+  background: linear-gradient(135deg, var(--accent) 0%, #ff9801 100%);
+  color: #07101a;
+  border-color: var(--accent);
+  transform: translateY(-3px);
+  box-shadow: 0 12px 32px rgba(255, 183, 1, 0.32);
+}
+
 .btn {
   display: inline-flex;
   align-items: center;

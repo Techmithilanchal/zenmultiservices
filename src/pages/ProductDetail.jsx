@@ -1,4 +1,5 @@
 import { useParams, Link } from 'react-router-dom'
+import SEO from '../components/SEO.jsx'
 import led from '../assets/led.png'
 import wires from '../assets/wires.png'
 import switches from '../assets/switches.png'
@@ -170,6 +171,7 @@ export default function ProductDetail() {
   if (!product) {
     return (
       <main>
+        <SEO title="Product Not Found" description="The requested electrical product could not be found." />
         <section className="hero">
           <div className="hero-overlay" />
           <div className="hero-content">
@@ -184,6 +186,13 @@ export default function ProductDetail() {
 
   return (
     <main>
+      <SEO
+        title={`${product.name} - Specification & Supplier`}
+        description={`${product.description} Supplied and installed by Zen Multi Services across Bihar & Jharkhand.`}
+        keywords={`${product.name}, Zen Multi Services, Electrical Equipment Supplier, ${product.name} Specifications`}
+        canonicalPath={`/product/${productId}`}
+      />
+
       <section className="hero">
         <div className="hero-overlay" />
         <div className="hero-content">
@@ -191,7 +200,7 @@ export default function ProductDetail() {
           <h1 className="hero-title">{product.name}</h1>
           <p className="hero-text">{product.description}</p>
           <div className="hero-actions">
-            <a className="btn btn-primary" href="/contact">Request Quote</a>
+            <Link className="btn btn-primary" to="/contact">Request Quote</Link>
             <Link className="btn btn-outline" to="/product">Back to Products</Link>
           </div>
         </div>
@@ -213,7 +222,7 @@ export default function ProductDetail() {
               ))}
             </ul>
 
-            <a className="btn btn-primary" href="/contact">Enquire Now</a>
+            <Link className="btn btn-primary" to="/contact">Enquire Now</Link>
           </div>
         </div>
       </section>
@@ -242,8 +251,8 @@ export default function ProductDetail() {
           <p>Contact our team to discuss your specific requirements and get a customized quote.</p>
         </div>
         <div style={{ textAlign: 'center' }}>
-          <a className="btn btn-primary" href="/contact" style={{ marginRight: '12px', marginBottom: '12px' }}>Request Quote</a>
-          <a className="btn btn-outline" href="/product">View More Products</a>
+          <Link className="btn btn-primary" to="/contact" style={{ marginRight: '12px', marginBottom: '12px' }}>Request Quote</Link>
+          <Link className="btn btn-outline" to="/product">View More Products</Link>
         </div>
       </section>
     </main>

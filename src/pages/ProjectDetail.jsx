@@ -1,5 +1,6 @@
 import { useParams, Link } from 'react-router-dom'
 import { useEffect, useState } from 'react'
+import SEO from '../components/SEO.jsx'
 import ImageSlider from '../components/ImageSlider.jsx'
 import highway from '../assets/highway.jpeg'
 import stadium from '../assets/stadium.jpeg'
@@ -109,6 +110,7 @@ export default function ProjectDetail() {
   if (!project) {
     return (
       <main>
+        <SEO title="Project Not Found" description="The requested project details could not be found." />
         <section className="hero">
           <div className="hero-overlay" />
           <div className="hero-content">
@@ -123,6 +125,13 @@ export default function ProjectDetail() {
 
   return (
     <main>
+      <SEO
+        title={`${project.name} Case Study`}
+        description={`${project.overview} Portfolio project by Zen Multi Services.`}
+        keywords={`${project.name}, Electrical Installation Case Study, Zen Multi Services Projects`}
+        canonicalPath={`/project/${projectId}`}
+      />
+
       <section className="hero">
         <div className="hero-overlay" />
         <div className="hero-content">
@@ -130,7 +139,7 @@ export default function ProjectDetail() {
           <h1 className="hero-title">{project.name}</h1>
           <p className="hero-text">{project.description}</p>
           <div className="hero-actions">
-            <a className="btn btn-primary" href="/contact">Get In Touch</a>
+            <Link className="btn btn-primary" to="/contact">Get In Touch</Link>
             <Link className="btn btn-outline" to="/project">Back to Projects</Link>
           </div>
         </div>
@@ -152,7 +161,7 @@ export default function ProjectDetail() {
               ))}
             </ul>
 
-            <a className="btn btn-primary" href="/contact">Request Quote</a>
+            <Link className="btn btn-primary" to="/contact">Request Quote</Link>
           </div>
         </div>
       </section>
@@ -194,8 +203,8 @@ export default function ProjectDetail() {
           <p>Contact our expert team to discuss your specific requirements and get a detailed proposal.</p>
         </div>
         <div style={{ textAlign: 'center' }}>
-          <a className="btn btn-primary" href="/contact" style={{ marginRight: '12px', marginBottom: '12px' }}>Request Project Quote</a>
-          <a className="btn btn-outline" href="/project">View More Projects</a>
+          <Link className="btn btn-primary" to="/contact" style={{ marginRight: '12px', marginBottom: '12px' }}>Request Project Quote</Link>
+          <Link className="btn btn-outline" to="/project">View More Projects</Link>
         </div>
       </section>
     </main>

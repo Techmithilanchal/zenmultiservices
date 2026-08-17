@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react'
+import SEO from '../components/SEO.jsx'
 
 export default function Contact() {
   const [message, setMessage] = useState('')
@@ -19,11 +20,9 @@ export default function Contact() {
     e.preventDefault()
     const form = new FormData(e.target)
     const name = form.get('name') || ''
-    const email = form.get('email') || ''
-    const phone = form.get('phone') || ''
     const body = message || (form.get('message') || '')
 
-    const text = `Hello,\n\nI would like to inquire about your services.\n\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nMessage:\n${body}`
+    const text = `Hello,\n\nI would like to inquire about your services.\n\nName: ${name}\n\nMessage:\n${body}`
     const businessNumber = '917903243107'
     const url = `https://wa.me/${businessNumber}?text=${encodeURIComponent(text)}`
     window.open(url, '_blank')
@@ -36,8 +35,15 @@ export default function Contact() {
 
   return (
     <main className="section section-contact">
+      <SEO
+        title="Contact Us - Zen Multi Services Muzaffarpur"
+        description="Get in touch with Zen Multi Services for High Mast Pole quotes, Octagonal Poles, Solar Street Lighting, and Commercial Electrical Installation in Bihar & Jharkhand. Phone: 7903243107."
+        keywords="Contact Zen Multi Services, Electrical Quotation Muzaffarpur, High Mast Pole Quote, Phone 7903243107"
+        canonicalPath="/contact"
+      />
+
       <div className="section-header">
-        <h2>Contact</h2>
+        <h2>Contact Us</h2>
       </div>
       <div className="contact-grid">
         <form className="contact-form" onSubmit={handleWhatsAppSubmit}>
@@ -46,16 +52,8 @@ export default function Contact() {
             <input type="text" name="name" placeholder="Your Name" required />
           </label>
           <label>
-            Your Email
-            <input type="email" name="email" placeholder="Your Email" />
-          </label>
-          <label>
-            Your Phone
-            <input type="tel" name="phone" placeholder="Your Phone (required)" required />
-          </label>
-          <label>
             Your Message
-            <textarea name="message" placeholder="Your Message" rows={6} value={message} onChange={(e) => setMessage(e.target.value)} />
+            <textarea name="message" placeholder="Your Message" rows={6} value={message} onChange={(e) => setMessage(e.target.value)} required />
           </label>
           <div style={{ display: 'flex', gap: 8, alignItems: 'center' }}>
             <button className="btn btn-primary" type="submit">
@@ -81,17 +79,17 @@ export default function Contact() {
             <span>✉️</span>
             <span>zenmultiservicesmurz@gmail.com</span>
           </div>
-            <div className="contact-item">
-              <span>🕒</span>
-              <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
-            </div>
-            <div className="contact-item">
-              <span>🔗</span>
-              <span>
-                <a href="https://www.facebook.com" target="_blank" rel="noreferrer">Facebook</a> ·
-                <a href="https://www.linkedin.com" target="_blank" rel="noreferrer"> LinkedIn</a>
-              </span>
-            </div>
+          <div className="contact-item">
+            <span>🕒</span>
+            <span>Mon - Sat: 9:00 AM - 6:00 PM</span>
+          </div>
+          <div className="contact-item">
+            <span>🔗</span>
+            <span>
+              <a href="https://www.facebook.com" target="_blank" rel="noreferrer">Facebook</a> · 
+              <a href="https://www.linkedin.com" target="_blank" rel="noreferrer"> LinkedIn</a>
+            </span>
+          </div>
           <div className="contact-item">
             <span>📍</span>
             <span>Muzaffarpur, Bihar</span>

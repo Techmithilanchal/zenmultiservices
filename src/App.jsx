@@ -49,10 +49,10 @@ function App() {
         <nav className="nav-bar">
           <div className="nav-left">
             <div className="nav-logo">
-              <NavLink to="/" onClick={() => {}}>
+              <NavLink to="/" onClick={closeNav} style={{ display: 'flex', alignItems: 'center', gap: '12px', textDecoration: 'none' }}>
                 <img src="/zen-logo.png" alt="Zen Multi Services Logo" className="logo-img" />
+                <span className="logo-text">ZEN MULTI SERVICES</span>
               </NavLink>
-              <span className="logo-text">ZEN MULTI SERVICES</span>
             </div>
           </div>
 
