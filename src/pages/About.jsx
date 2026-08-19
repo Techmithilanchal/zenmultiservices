@@ -1,5 +1,6 @@
-import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import SEO from '../components/SEO.jsx'
+import FeaturedProjects from '../components/FeaturedProjects.jsx'
 import philipsLogo from '../assets/philips-logo.jpeg'
 import ushaLogo from '../assets/usha-logo.jpg'
 import cromptonLogo from '../assets/crompton-logo.png'
@@ -7,67 +8,93 @@ import orientLogo from '../assets/orient-logo.png'
 import panasonicLogo from '../assets/panasonic-logo.png'
 import keiLogo from '../assets/kei-logo.webp'
 import transrailLogo from '../assets/transrail-logo.webp'
-import highway from '../assets/highway.jpeg'
-import stadium from '../assets/stadium.jpeg'
-import industrial from '../assets/industrial.jpeg'
-import custom from '../assets/custom-highway.jpeg'
-import heroImg from '../assets/hero.png'
-
-const GALLERY = [
-  { src: heroImg, alt: 'Zen Installations' },
-  { src: highway, alt: 'Highway Lighting' },
-  { src: stadium, alt: 'Stadium Lighting' },
-  { src: industrial, alt: 'Industrial Installations' },
-  { src: custom, alt: 'Custom Project' }
-]
 
 export default function About() {
-  const [openIndex, setOpenIndex] = useState(-1)
-
-  function openGallery(idx) {
-    setOpenIndex(idx)
-  }
-
-  function closeGallery() {
-    setOpenIndex(-1)
-  }
-
-  function prev() {
-    setOpenIndex((i) => (i <= 0 ? GALLERY.length - 1 : i - 1))
-  }
-
-  function next() {
-    setOpenIndex((i) => (i >= GALLERY.length - 1 ? 0 : i + 1))
-  }
-
   return (
     <main>
       <SEO
         title="About Us - Leading Electrical & Highmast Supplier"
-        description="Learn about Zen Multi Services, our mission, experienced team, and authorized brand partnerships with Philips, Usha, Crompton, Orient, Panasonic, KEI, and Transrail in Bihar & Jharkhand."
-        keywords="About Zen Multi Services, Electrical Contractor Muzaffarpur, Philips Partner Bihar, High Mast Pole Supplier"
+        description="Learn about Zen Multi Services, our mission, experienced team, and authorized brand partnerships with Philips, Usha, Crompton, Orient, Panasonic, KEI, and Transrail across Pan India."
+        keywords="About Zen Multi Services, Electrical Contractor Pan India, Philips Partner, High Mast Pole Supplier"
         canonicalPath="/about"
       />
 
-      <section className="section">
+      <section className="hero">
+        <div className="hero-overlay" />
+        <div className="hero-content">
+          <p className="hero-subtitle">ABOUT ZEN MULTI SERVICES</p>
+          <h1 className="hero-title">
+            Pioneering Electrical &amp; <span>Lighting Infrastructure</span>
+          </h1>
+          <p className="hero-text">End-to-end supply and installation for electrical and lighting systems across Pan India.</p>
+          <div className="hero-actions">
+            <Link className="btn btn-primary" to="/contact">
+              Contact Our Team
+            </Link>
+            <a className="btn btn-outline" href="#about-info">
+              Learn More
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section id="about-info" className="section">
         <div className="section-header">
-          <h2>About Zen Multi Services</h2>
-          <p className="muted">We deliver end-to-end supply and installation for electrical and lighting systems across Bihar and Jharkhand.</p>
+          <h2>Who We Are</h2>
+          <p className="muted">Delivering excellence in power distribution, high mast pole installations, and solar lighting solutions.</p>
         </div>
 
-        <div className="grid grid-3" style={{ alignItems: 'start', gap: 24 }}>
-          <div className="card" style={{ textAlign: 'left' }}>
+        <div className="grid grid-3" style={{ alignItems: 'stretch', gap: 28 }}>
+          <article className="feature-card">
+            <div className="feature-icon-wrapper">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="6"></circle>
+                <circle cx="12" cy="12" r="2"></circle>
+              </svg>
+            </div>
             <h3>Our Mission</h3>
-            <p className="muted">Provide robust, reliable lighting and electrical infrastructure that stands the test of time. We focus on safety, efficiency and long-term support.</p>
-          </div>
-          <div className="card" style={{ textAlign: 'left' }}>
+            <p>Provide robust, reliable lighting and electrical infrastructure that stands the test of time with safety, efficiency and long-term support.</p>
+            <div className="feature-tags">
+              <span className="feature-tag">✓ Safety First</span>
+              <span className="feature-tag">✓ Maximum Efficiency</span>
+              <span className="feature-tag">✓ Lifetime Support</span>
+            </div>
+          </article>
+
+          <article className="feature-card">
+            <div className="feature-icon-wrapper">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                <circle cx="9" cy="7" r="4"></circle>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+              </svg>
+            </div>
             <h3>Our Team</h3>
-            <p className="muted">Experienced engineers, field technicians and project managers who handle everything from planning to handover.</p>
-          </div>
-          <div className="card" style={{ textAlign: 'left' }}>
+            <p>Experienced engineers, field technicians and project managers who handle everything seamlessly from planning to final handover.</p>
+            <div className="feature-tags">
+              <span className="feature-tag">✓ Certified Engineers</span>
+              <span className="feature-tag">✓ Field Specialists</span>
+              <span className="feature-tag">✓ Turnkey Delivery</span>
+            </div>
+          </article>
+
+          <article className="feature-card">
+            <div className="feature-icon-wrapper">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                <circle cx="12" cy="8" r="7"></circle>
+                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+              </svg>
+            </div>
             <h3>Why Choose Us</h3>
-            <p className="muted">Local expertise, trusted brand partnerships, and a track record of on-time project delivery across highways, stadia and industrial sites.</p>
-          </div>
+            <p>Local expertise, authorized brand partnerships, and a proven track record of on-time project execution across highways, stadia and industrial sites.</p>
+            <div className="feature-tags">
+              <span className="feature-tag">✓ Genuine Brands</span>
+              <span className="feature-tag">✓ On-Time Handover</span>
+              <span className="feature-tag">✓ Pan-India Service</span>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -100,33 +127,7 @@ export default function About() {
         </div>
       </section>
 
-      <section className="section">
-        <div className="section-header">
-          <h2>Project Gallery</h2>
-          <p className="muted">Selected installations and completed projects — click to enlarge.</p>
-        </div>
-
-        <div className="gallery">
-          {GALLERY.map((g, idx) => (
-            <button key={g.src} className="gallery-item" onClick={() => openGallery(idx)}>
-              <img src={g.src} alt={g.alt} />
-              <div className="gallery-caption">{g.alt}</div>
-            </button>
-          ))}
-        </div>
-
-        {openIndex >= 0 && (
-          <div className="lightbox" onClick={closeGallery}>
-            <button className="lightbox-close" onClick={closeGallery}>✕</button>
-            <button className="lightbox-prev" onClick={(e) => { e.stopPropagation(); prev(); }}>&lt;</button>
-            <div className="lightbox-content" onClick={(e) => e.stopPropagation()}>
-              <img src={GALLERY[openIndex].src} alt={GALLERY[openIndex].alt} />
-              <div className="lightbox-caption">{GALLERY[openIndex].alt}</div>
-            </div>
-            <button className="lightbox-next" onClick={(e) => { e.stopPropagation(); next(); }}>&gt;</button>
-          </div>
-        )}
-      </section>
+      <FeaturedProjects />
     </main>
   )
 }

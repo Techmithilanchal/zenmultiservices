@@ -188,7 +188,7 @@ export default function ProductDetail() {
     <main>
       <SEO
         title={`${product.name} - Specification & Supplier`}
-        description={`${product.description} Supplied and installed by Zen Multi Services across Bihar & Jharkhand.`}
+        description={`${product.description} Supplied and installed by Zen Multi Services across Pan India.`}
         keywords={`${product.name}, Zen Multi Services, Electrical Equipment Supplier, ${product.name} Specifications`}
         canonicalPath={`/product/${productId}`}
       />

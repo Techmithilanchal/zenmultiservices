@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import SEO from '../components/SEO.jsx';
+import FeaturedProjects from '../components/FeaturedProjects.jsx';
 import led from '../assets/led.png';
 import wires from '../assets/wires.png';
 import switches from '../assets/switches.png';
@@ -8,9 +9,6 @@ import octagonal from '../assets/octagonal.png';
 import solar from '../assets/solar.png';
 import decorative from '../assets/decorative.png';
 import street from '../assets/street.png';
-import highway from '../assets/highway.jpeg';
-import stadium from '../assets/stadium.jpeg';
-import industrial from '../assets/industrial.jpeg';
 import philipsLogo from '../assets/philips-logo.jpeg';
 import ushaLogo from '../assets/usha-logo.jpg';
 import cromptonLogo from '../assets/crompton-logo.png';
@@ -36,8 +34,8 @@ export default function Home() {
     <main className="home">
       <SEO
         title="High Mast Poles, Octagonal Poles & Solar Lighting Solutions"
-        description="Zen Multi Services is a leading electrical supplier and project installer specializing in High Mast Lighting, Octagonal Poles, Solar Street Lights, and Heavy Duty Wires & Cables across Bihar and Jharkhand."
-        keywords="High Mast Poles Bihar, Octagonal Lighting Poles Muzaffarpur, Solar Street Lights Jharkhand, Industrial Electrical Supplier, Zen Multi Services"
+        description="Zen Multi Services is a leading electrical supplier and project installer specializing in High Mast Lighting, Octagonal Poles, Solar Street Lights, and Heavy Duty Wires & Cables across Pan India."
+        keywords="High Mast Poles, Octagonal Lighting Poles, Solar Street Lights, Industrial Electrical Supplier, Pan India Projects, Zen Multi Services"
         canonicalPath="/"
       />
 
@@ -49,7 +47,7 @@ export default function Home() {
             Electrical Supplier & <span> Installation Solutions</span>
           </h1>
           <p className="hero-text">Supply • Installation • Project Support</p>
-          <p className="hero-area">Service Area: Bihar • Jharkhand</p>
+          <p className="hero-area">🌐 Service Area: Pan-India Coverage</p>
           <div className="hero-actions">
             <Link className="btn btn-primary" to="/contact">
               Contact Us
@@ -72,7 +70,13 @@ export default function Home() {
             <div className="product-body">
               <h3>LED Lights</h3>
               <p>Energy-efficient LED modules for highways, streets and stadiums.</p>
-              <Link className="btn btn-outline" to="/product/led">View Details</Link>
+              <Link className="btn-project-action" to="/product/led">
+                <span>View Details</span>
+                <svg className="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </Link>
             </div>
           </article>
 
@@ -81,7 +85,13 @@ export default function Home() {
             <div className="product-body">
               <h3>Wires &amp; Cables</h3>
               <p>Industrial-grade wiring solutions for safe power distribution.</p>
-              <Link className="btn btn-outline" to="/product/wires">View Details</Link>
+              <Link className="btn-project-action" to="/product/wires">
+                <span>View Details</span>
+                <svg className="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </Link>
             </div>
           </article>
 
@@ -90,7 +100,13 @@ export default function Home() {
             <div className="product-body">
               <h3>Switches</h3>
               <p>Durable switches and control gear for residential and commercial use.</p>
-              <Link className="btn btn-outline" to="/product/switches">View Details</Link>
+              <Link className="btn-project-action" to="/product/switches">
+                <span>View Details</span>
+                <svg className="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </Link>
             </div>
           </article>
 
@@ -99,7 +115,13 @@ export default function Home() {
             <div className="product-body">
               <h3>High Mast Systems</h3>
               <p>Robust high mast poles and fixtures for large-area illumination.</p>
-              <Link className="btn btn-outline" to="/product/highmast">View Details</Link>
+              <Link className="btn-project-action" to="/product/highmast">
+                <span>View Details</span>
+                <svg className="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </Link>
             </div>
           </article>
 
@@ -108,7 +130,13 @@ export default function Home() {
             <div className="product-body">
               <h3>Octagonal Poles</h3>
               <p>Corrosion-resistant poles built to engineering standards.</p>
-              <Link className="btn btn-outline" to="/product/poles">View Details</Link>
+              <Link className="btn-project-action" to="/product/poles">
+                <span>View Details</span>
+                <svg className="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </Link>
             </div>
           </article>
 
@@ -117,7 +145,13 @@ export default function Home() {
             <div className="product-body">
               <h3>Solar Street Lights</h3>
               <p>Self-contained solar luminaires for remote and off-grid areas.</p>
-              <Link className="btn btn-outline" to="/product/solar">View Details</Link>
+              <Link className="btn-project-action" to="/product/solar">
+                <span>View Details</span>
+                <svg className="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </Link>
             </div>
           </article>
 
@@ -126,7 +160,13 @@ export default function Home() {
             <div className="product-body">
               <h3>Decorative Poles</h3>
               <p>Stylish lighting poles for parks, promenades and civic spaces.</p>
-              <Link className="btn btn-outline" to="/product/decorative">View Details</Link>
+              <Link className="btn-project-action" to="/product/decorative">
+                <span>View Details</span>
+                <svg className="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </Link>
             </div>
           </article>
 
@@ -135,35 +175,19 @@ export default function Home() {
             <div className="product-body">
               <h3>Street Lighting</h3>
               <p>Complete street lighting systems with control options.</p>
-              <Link className="btn btn-outline" to="/product/street">View Details</Link>
+              <Link className="btn-project-action" to="/product/street">
+                <span>View Details</span>
+                <svg className="btn-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round">
+                  <line x1="5" y1="12" x2="19" y2="12"></line>
+                  <polyline points="12 5 19 12 12 19"></polyline>
+                </svg>
+              </Link>
             </div>
           </article>
         </div>
       </section>
 
-      <section className="section section-projects">
-        <div className="section-header">
-          <h2>Projects</h2>
-          <p>Showcasing Our Expertise</p>
-        </div>
-        <div className="grid grid-3">
-          <div className="project">
-            <div className="project-media"><img src={highway} alt="Highway Lighting Installation" /></div>
-            <h3>Highway Lighting</h3>
-            <Link className="btn btn-outline" to="/project/highway" style={{ marginTop: '12px' }}>Explore Project</Link>
-          </div>
-          <div className="project">
-            <div className="project-media"><img src={stadium} alt="Stadium High Mast Lighting" /></div>
-            <h3>Stadium Lighting</h3>
-            <Link className="btn btn-outline" to="/project/stadium" style={{ marginTop: '12px' }}>Explore Project</Link>
-          </div>
-          <div className="project">
-            <div className="project-media"><img src={industrial} alt="Industrial Electrical Installation" /></div>
-            <h3>Industrial Installations</h3>
-            <Link className="btn btn-outline" to="/project/industrial" style={{ marginTop: '12px' }}>Explore Project</Link>
-          </div>
-        </div>
-      </section>
+      <FeaturedProjects title="Projects" subtitle="Showcasing Our Expertise" />
 
       <section className="section section-brands">
         <div className="section-header">

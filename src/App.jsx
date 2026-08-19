@@ -1,5 +1,3 @@
-
-
 import './App.css'
 import { useEffect } from 'react'
 import { NavLink, Routes, Route } from 'react-router-dom'
@@ -23,9 +21,7 @@ function App() {
       const root = document.documentElement
       if (!root.classList.contains('nav-open')) return
       const target = e.target
-      // if click is inside nav-bar or nav-toggle, ignore
       if (target.closest && target.closest('.nav-bar')) return
-      // otherwise close
       root.classList.remove('nav-open')
     }
 
