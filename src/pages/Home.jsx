@@ -9,7 +9,7 @@ import octagonal from '../assets/octagonal.png';
 import solar from '../assets/solar.png';
 import decorative from '../assets/decorative.png';
 import street from '../assets/street.png';
-import philipsLogo from '../assets/philips-logo.jpeg';
+import havellsLogo from '../assets/havells-logo.svg';
 import ushaLogo from '../assets/usha-logo.jpg';
 import cromptonLogo from '../assets/crompton-logo.png';
 import orientLogo from '../assets/orient-logo.png';
@@ -195,7 +195,7 @@ export default function Home() {
         </div>
         <div className="brands">
           <div className="brand">
-            <img src={philipsLogo} alt="PHILIPS Authorized Partner" />
+            <img src={havellsLogo} alt="HAVELLS Authorized Partner" />
           </div>
           <div className="brand">
             <img src={ushaLogo} alt="USHA Authorized Partner" />

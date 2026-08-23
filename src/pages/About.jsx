@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 import SEO from '../components/SEO.jsx'
 import FeaturedProjects from '../components/FeaturedProjects.jsx'
-import philipsLogo from '../assets/philips-logo.jpeg'
+import havellsLogo from '../assets/havells-logo.svg'
 import ushaLogo from '../assets/usha-logo.jpg'
 import cromptonLogo from '../assets/crompton-logo.png'
 import orientLogo from '../assets/orient-logo.png'
@@ -14,8 +14,8 @@ export default function About() {
     <main>
       <SEO
         title="About Us - Leading Electrical & Highmast Supplier"
-        description="Learn about Zen Multi Services, our mission, experienced team, and authorized brand partnerships with Philips, Usha, Crompton, Orient, Panasonic, KEI, and Transrail across Pan India."
-        keywords="About Zen Multi Services, Electrical Contractor Pan India, Philips Partner, High Mast Pole Supplier"
+        description="Learn about Zen Multi Services, our mission, experienced team, and authorized brand partnerships with Havells, Usha, Crompton, Orient, Panasonic, KEI, and Transrail across Pan India."
+        keywords="About Zen Multi Services, Electrical Contractor Pan India, Havells Partner, High Mast Pole Supplier"
         canonicalPath="/about"
       />
 
@@ -104,7 +104,7 @@ export default function About() {
         </div>
         <div className="brands">
           <div className="brand">
-            <img src={philipsLogo} alt="PHILIPS" />
+            <img src={havellsLogo} alt="HAVELLS" />
           </div>
           <div className="brand">
             <img src={ushaLogo} alt="USHA" />
